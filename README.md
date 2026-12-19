@@ -1,11 +1,9 @@
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00cf5d&height=180&section=header&text=Shiam%20Hossain&fontSize=48&fontColor=0d1117&desc=Full-Stack%20Developer%20%C2%B7%20React%20%26%20Next.js&descSize=18&descAlignY=72&fontAlignY=38" width="100%" alt="Shiam Hossain — Full-Stack Developer" />
+<img src="banner.svg" width="100%" alt="Shiam Hossain — Full-Stack Developer · React &amp; Next.js" />
 
 <p align="center">
   <a href="https://shiam-hossain.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00cf5d?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shiam-hossain/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shiamhossain1995@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-Full--time%20%26%20Remote-00cf5d?style=for-the-badge" alt="Open to work: full-time and remote" />
 </p>
 
 ## 👋 Hi, I'm Shiam
