@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Shiam Hossain — Full-Stack Developer, React and Next.js">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1410"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00cf5d"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#00cf5d" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00cf5d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#dots)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glow)"/>
+
+  <path d="M0 205 C 200 170, 380 240, 600 205 S 1000 170, 1200 200 L1200 244 Q1200 260 1184 260 L16 260 Q0 260 0 244 Z" fill="url(#wave)" fill-opacity="0.18"/>
+  <path d="M0 228 C 240 200, 420 258, 640 226 S 1010 200, 1200 224 L1200 244 Q1200 260 1184 260 L16 260 Q0 260 0 244 Z" fill="url(#wave)" fill-opacity="0.55"/>
+
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="72" y="54" width="176" height="30" rx="15" fill="#00cf5d" fill-opacity="0.14" stroke="#00cf5d" stroke-opacity="0.5"/>
+    <circle cx="92" cy="69" r="5" fill="#00cf5d"/>
+    <text x="106" y="74" font-size="14" font-weight="600" fill="#5ee69a">Open to work</text>
+
+    <text x="70" y="140" font-size="58" font-weight="700" fill="#ffffff">Shiam Hossain</text>
+    <text x="72" y="178" font-size="22" fill="#9aa7b2">Full-Stack Developer <tspan fill="#00cf5d">·</tspan> React &amp; Next.js <tspan fill="#00cf5d">·</tspan> 5+ years</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa7b2">
+    <text x="900" y="78"><tspan fill="#00cf5d">const</tspan> stack = [</text>
+    <text x="924" y="102">"TypeScript", "Next.js",</text>
+    <text x="924" y="126">"Node.js", "PostgreSQL"</text>
+    <text x="900" y="150">];</text>
+  </g>
+</svg>
