@@ -86,5 +86,3 @@ I build fast, accessible **React** and **Next.js** applications, from reusable c
 ## 🤝 Let's work together
 
 I'm open to **full-time and remote** roles as a Full-Stack or Frontend Engineer. If you have a role, project or idea in mind, [send me an email](mailto:shiamhossain1995@gmail.com) or [say hello on my portfolio](https://shiam-hossain.vercel.app/contact).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00cf5d&height=100&section=footer" width="100%" alt="" />
